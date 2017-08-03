@@ -19,4 +19,9 @@
     * [How to build coreboot](https://www.coreboot.org/Build_HOWTO)
     * [Chosing the right payload for you](https://www.coreboot.org/Payloads)
 
-  * A bit of balls
+# Software
+  * [flashrom (I recommend the latest version)](https://www.flashrom.org/Downloads)
+    * The For flashrom you need the following dependencies: 
+``(sudo apt install) build-essential pciutils-dev zlib1g-dev  libfti-dev libusb-dev subversion``
+  * The 'wiringpi' package to communicate with the GPIOs
+  * the 
