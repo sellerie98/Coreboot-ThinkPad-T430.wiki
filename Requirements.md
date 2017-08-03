@@ -18,3 +18,5 @@
   * About Coreboot:
     * [How to build coreboot](https://www.coreboot.org/Build_HOWTO)
     * [Chosing the right payload for you](https://www.coreboot.org/Payloads)
+
+  * A bit of balls
