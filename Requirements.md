@@ -16,6 +16,6 @@
     * [Big GPIO Bar (40 pins)](https://www.raspberrypi.org/documentation/usage/gpio-plus-and-raspi2/README.md) (Rev 2 and 3)
  
   * About Coreboot:
-    * [How to build coreboot for you](https://www.coreboot.org/Build_HOWTO)
-    * 
+    * [How to build coreboot](https://www.coreboot.org/Build_HOWTO)
+    * [Chosing the right payload for you](https://www.coreboot.org/Payloads)
 
