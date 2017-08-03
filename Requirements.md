@@ -20,8 +20,9 @@
     * [Chosing the right payload for you](https://www.coreboot.org/Payloads)
 
 # Software
-  * The For flashrom you need the following dependencies: (sudo apt install) ``build-essential pciutils-dev zlib1g-dev  libfti-dev libusb-dev subversion``
+  * For compiling flashrom and coreboot you need the following dependencies: (sudo apt install) ``build-essential pciutils-dev zlib1g-dev  libfti-dev libusb-dev subversion wiringpi libncurses5-dev``
   * [flashrom (I recommend the latest version)](https://www.flashrom.org/Downloads)
+  * ``"modprobe spi_bcm2835 # If that fails you may wanna try the older spi_bcm2708 module instead
+     modprobe spidev" - The flashrom wiki about flashing with the Raspberry Pi``
     
-  * The 'wiringpi' package to communicate with the GPIOs
-  * the 
+  * the latest version of coreboot 
