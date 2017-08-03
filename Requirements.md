@@ -26,5 +26,3 @@
   * Loading the spi kernel modules via ``"modprobe spi_bcm2835 # If that fails you may wanna try the older spi_bcm2708 module instead"``
   * ``"modprobe spidev - The flashrom wiki about flashing with the Raspberry Pi"``
   * [The latest version of coreboot](https://www.coreboot.org/Build_HOWTO#Building_coreboot)
-
-* A pair :)
