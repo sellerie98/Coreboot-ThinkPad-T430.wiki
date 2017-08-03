@@ -4,7 +4,7 @@
 - A Lenovo Thinkpad T430 mainboard or at least the BIOS chips of/for it
 - A Raspberry Pi type B (Rev is not relevant, as long as it has GPIO pins) with an SDcard, display and keyboard
 - A [SOIC8 chip clamp](https://www.amazon.com/CPT-063-Test-Clip-SOIC8-Pomona/dp/B00HHH65T4) (This one or a similar one)
-- 6-7 Female-Female Jumper wires
+- 6 (I recommend 7) Female-Female Jumper wires
 
 # Documentation:
   * About the T430:
