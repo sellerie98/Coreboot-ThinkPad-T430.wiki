@@ -1,6 +1,6 @@
 # In this wiki pages I document/write how I installed coreboot on a Lenovo Thinkpad T430.
 
-**This is NOT a guide, neither is this a documentation**, but when you read it, you know how to do it and get quite some extra infos I collected while doing so. Big thanks to [jn](https://github.com/neuschaefer) and [@CCCAC](https://twitter.com/CCCAC) for helping me out with giving a hella lotta info, experience, (hardware-)resources, strong nerves and a shitload of Club Mate.
+**This is NOT a guide, neither is this a documentation**, but when you read it, you know how to do it and get quite some extra infos I collected while doing so. Big thanks to [jn](https://github.com/neuschaefer), TobiX (Link possibly coming soon) and the rest of [@CCCAC](https://twitter.com/CCCAC) for helping me out with giving a hella lotta info, experience, (hardware-)resources, strong nerves and a shitload of Club Mate.
 
 The Thinkpad T430 uses two BIOS Chips, which are summarized to use one 12MB storage pool together.
 The first chip is a 4MB MX25L3205D and the second chip is a 8MB MX25L6405D or protocol-compatible chip.
