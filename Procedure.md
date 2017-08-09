@@ -20,4 +20,13 @@ but you should make sure to get it on properly to prevent damage to the chip.
 5. run ``# ./flashrom -p linux_spi:dev=/dev/spidev0.0`` to check whether the chip is regonized.
 When it does, you can start dumping the chip with ``# ./flashrom -p linux_spi:dev=/dev/spidev0.0 -r <pathtodumpfile>``
 I recommend to create at least 3 dumps and comparing them after creating. You can either use MD5 or another checksum mechanism.
-[WIP]
+In case it does not, check your pin connections and whether the pinout is correct on the RasPi side.
+Also check whether the clamp seats properly. As long as VCC is not connected on another pin than gnd or VCC
+(Dont try to connect it with swapped VCC and 3.3 as this can lead to unexpectable things!) the chip most probably wont be damaged.
+
+6. When you successfully created multiple dumps of your bios chips, I recommend creating dumps of both chips and creating copies **OFFSITE** (e.g. on a USB drive), you can now build your coreboot: Git clone the coreboot repo (see the resources page) and type make menuconfig or make nconfig. It is recommended to define the device under Mainboard first to use optimized defaults. Set the chip size to 4MB. 
+
+7. After checking the file size (It needs to be exactly 4M in size), flash the coreboot.rom file to your 4MB chip with ``# ./flashrom -p linux_spi:dev=/dev/spidev0.0 -w <pathtoromfile> (-c <Recognized chip>)``. When this is done, you should be good to go.
+
+Optional:
+8. Use me_cleaner on a copy of a valid dump file you created off the SECOND (8M) chip and clean the Intel ME on it to a point where it is basically unfunctional. Now flash the image back to the second chip with the command from the step above. When this is done: Congratulations, you successfully installed coreboot and cleaned the Intel ME!
